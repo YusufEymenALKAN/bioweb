@@ -1,0 +1,458 @@
+<!-- cevaplar:badabacadc-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title> Biyoloji Quiz </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="quest-1.css">
+    <link rel="stylesheet" href="quest-2.css">
+    <link rel="stylesheet" href="quest-3.css">
+    <link rel="stylesheet" href="quest-4.css">
+    <link rel="stylesheet" href="quest-5.css">
+    <link rel="stylesheet" href="quest-6.css">
+    <link rel="stylesheet" href="quest-7.css">
+    <link rel="stylesheet" href="quest-8.css">
+    <link rel="stylesheet" href="quest-9.css">
+    <link rel="stylesheet" href="quest-10.css">
+    <link rel="stylesheet" href="develop.css">
+</head>
+
+<body>
+    <div id="all">
+        <input type="checkbox" id="Homepage_checkbox-about">
+        <input type="checkbox" id="Homepage_checkbox-start">
+        <input type="checkbox" id="Aboutpage_checkbox-next">
+        <input type="checkbox" id="Q1_checkbox-1">
+        <input type="checkbox" id="Q1_checkbox-2">
+        <input type="checkbox" id="Q1_checkbox-3">
+        <input type="checkbox" id="Q1_checkbox-4">
+        <input type="checkbox" id="Q1_checkbox-next">
+
+        <input type="checkbox" id="Q2_checkbox-1">
+        <input type="checkbox" id="Q2_checkbox-2">
+        <input type="checkbox" id="Q2_checkbox-3">
+        <input type="checkbox" id="Q2_checkbox-4">
+        <input type="checkbox" id="Q2_checkbox-next">
+
+        <input type="checkbox" id="Q3_checkbox-1">
+        <input type="checkbox" id="Q3_checkbox-2">
+        <input type="checkbox" id="Q3_checkbox-3">
+        <input type="checkbox" id="Q3_checkbox-4">
+        <input type="checkbox" id="Q3_checkbox-next">
+
+        <input type="checkbox" id="Q4_checkbox-1">
+        <input type="checkbox" id="Q4_checkbox-2">
+        <input type="checkbox" id="Q4_checkbox-3">
+        <input type="checkbox" id="Q4_checkbox-4">
+        <input type="checkbox" id="Q4_checkbox-next">
+
+        <input type="checkbox" id="Q5_checkbox-1">
+        <input type="checkbox" id="Q5_checkbox-2">
+        <input type="checkbox" id="Q5_checkbox-3">
+        <input type="checkbox" id="Q5_checkbox-4">
+        <input type="checkbox" id="Q5_checkbox-next">
+
+        <input type="checkbox" id="Q6_checkbox-1">
+        <input type="checkbox" id="Q6_checkbox-2">
+        <input type="checkbox" id="Q6_checkbox-3">
+        <input type="checkbox" id="Q6_checkbox-4">
+        <input type="checkbox" id="Q6_checkbox-next">
+
+        <input type="checkbox" id="Q7_checkbox-1">
+        <input type="checkbox" id="Q7_checkbox-2">
+        <input type="checkbox" id="Q7_checkbox-3">
+        <input type="checkbox" id="Q7_checkbox-4">
+        <input type="checkbox" id="Q7_checkbox-next">
+
+        <input type="checkbox" id="Q8_checkbox-1">
+        <input type="checkbox" id="Q8_checkbox-2">
+        <input type="checkbox" id="Q8_checkbox-3">
+        <input type="checkbox" id="Q8_checkbox-4">
+        <input type="checkbox" id="Q8_checkbox-next">
+
+        <input type="checkbox" id="Q9_checkbox-1">
+        <input type="checkbox" id="Q9_checkbox-2">
+        <input type="checkbox" id="Q9_checkbox-3">
+        <input type="checkbox" id="Q9_checkbox-4">
+        <input type="checkbox" id="Q9_checkbox-next">
+
+        <input type="checkbox" id="Q10_checkbox-1">
+        <input type="checkbox" id="Q10_checkbox-2">
+        <input type="checkbox" id="Q10_checkbox-3">
+        <input type="checkbox" id="Q10_checkbox-4">
+        <div class="min-cir"></div>
+        <div class="big-cir"></div>
+        <div id="Home_lock"></div>
+        <div id="Q_lock"></div>
+        <div id="box">
+            <div id="picture"></div>
+
+            <div id="Homepage_content">
+                <img id="Homepage_logo" src="pics/logo.png" alt="quiz-logo">
+                <p id="Homepage_welcome"> Biyoloji <span>Quiz Oyunu</span></p>
+                <p id="Homepage_sentence">Quiz çözmek, yeni şeyler öğrenmenize ve bilginizi geliştirmenize yardımcı olur.</p>
+
+                <button id="Homepage_about">
+                    <a href="" class="about_button">HAKKINDA</a>
+                </button>
+
+                <button id="Homepage_start">
+                    <a href="" class="start_button">BAŞLA</a>
+                </button>
+            </div>
+
+            <div id="Aboutpage_content">
+                <img id="Aboutpage_logo" src="pics/logo.png" alt="quiz-logo">
+
+                <div id="Aboutpage_introduction">
+                    <h4>Hakkında:</h4>
+                    <ul>
+                        <li>Bu <span>Quiz Oyunu</span> 10 Soru İçermektedir.</li>
+                        <li>Tüm sorular <span>BİYOLOJİ</span> <span></span>hakkındadır.</li>
+                    </ul>
+                    <h4>Kurallar:</h4>
+                    <ul>
+                        <li>burada  <span id="Aboutpage_win">ÇÖZMEK</span> için 10 soru bulunmaktadır.</li>
+                        <li>Quizin sonunda sizim toplam puanınız gözükür. <span id="Aboutpage_win"></span></li>
+                    </ul>
+                </div>
+                <button id="Aboutpage_next">
+                    <a href="" class="next_button">SONRAKİ</a>
+                </button>
+            </div>
+
+            <!-- Develop content-->
+            <div id="Develop_content">
+                <img id="Develop_logo" src="pics/logo.png" alt="quiz-logo">            
+                <div id="Develop_introduction">
+                    <h3>EMEĞİ GEÇENLER</h3>
+                    <h4>YUSUF EYMEN ALKAN</h4>
+                    <ul>
+                        <li>Biyoloji quiz websitesini hazırlayan kişi.</li>
+                    </ul>
+                </div>      
+                <button id="Develop_back">
+                    <a href="index.html" class="back_button">GERİ</a>
+                </button>
+            </div>
+
+            <!-- Question Section-->
+
+            <!-- Question 1 ---------------------------------------------------------------------------------->
+            <div id="Q1_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 1</span> 
+            </div>
+            <div id="Q1_grid-content-question">
+
+                <div id="Q1_question">
+                    <p><span>Sinir hücreleri aşağıdaki yapılardan hangisini bulundurmaz?</span></p>
+                </div>
+
+                <button id="Q1_choice1" class="choice">
+                 Mitokondri
+                </button>
+
+                <button id="Q1_choice2" class="choice">
+                    Sentrozom
+                </button>
+
+                <button id="Q1_choice3" class="choice">
+                    Çekirdek
+                </button>
+
+                <button id="Q1_choice4" class="choice">
+                    Ribozom
+                </button>
+            </div>
+            <button id="Q1_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 2 ---------------------------------------------------------------------------------->
+            <div id="Q2_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 2</span>
+            </div>
+            <div id="Q2_grid-content-question">
+
+                <div id="Q2_question">
+                    <p>Aşağıdakilerden hangisi sinapsların yapı ve özeliklerinden biri değildir?</p>
+                </div>
+
+                <button id="Q2_choice1" class="choice">
+                    Aksonlarla dentritler arasında olması
+                </button>
+
+                <button id="Q2_choice2" class="choice">
+                    Uyartının aksona göre hızlı iletilmesi
+                </button>
+
+                <button id="Q2_choice3" class="choice">
+                    Sinapslarda seçici direncin olması
+                </button>
+
+                <button id="Q2_choice4" class="choice">
+                    Nörotransmitter maddelerin salgılanması
+                </button>
+            </div>
+            <button id="Q2_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 3 ---------------------------------------------------------------------------------->
+            <div id="Q3_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 3</span>
+            </div>
+            <div id="Q3_grid-content-question">
+                <div id="Q3_question">
+                    <p>Bir sinir hücresinde impuls iletimi gerçekleşirken aşağıdaki olaylardan hangisi meydana gelmez?</p>
+                </div>
+
+                <button id="Q3_choice1" class="choice">
+                   Oksijen tüketimi
+                </button>
+
+                <button id="Q3_choice2" class="choice">
+                    İmpuls şiddetinin artması
+                </button>
+
+                <button id="Q3_choice3" class="choice">
+                    Karbondioksit üretimi
+                </button>
+
+                <button id="Q3_choice4" class="choice">
+                   Glikoz tüketimi
+                </button>
+            </div>
+            <button id="Q3_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 4 ---------------------------------------------------------------------------------->
+            <div id="Q4_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 4</span>
+            </div>
+            <div id="Q4_grid-content-question">
+                <div id="Q4_question">
+                    <p>Aşağıdakilerin hangilerinin arasında sinaps bulunmaz?</p>
+                </div>
+
+                <button id="Q4_choice1" class="choice">
+                    Duyu nöron – Motor nöron    
+                </button>
+
+                <button id="Q4_choice2" class="choice">
+                    Reseptör – Efektör
+                </button>
+
+                <button id="Q4_choice3" class="choice">
+                    Motor nöron – Efektör
+                </button>
+
+                <button id="Q4_choice4" class="choice">
+                    Ara nöron – Motor nöron
+                </button>
+            </div>
+            <button id="Q4_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 5 ---------------------------------------------------------------------------------->
+            <div id="Q5_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 5</span>
+            </div>
+            <div id="Q5_grid-content-question">
+                <div id="Q5_question">
+                    <p>Elimizi şiddetli bir şekilde yanlışlıkla vurduğumuzda verdiğimiz tepki, yavaş vurduğumuzda verdiğimiz tepkiden daha fazladır.</br><span>Bu durumun nedeni aşağıdakilerden hangisidir?</span></p>
+                </div>
+
+                <button id="Q5_choice1" class="choice">
+                    İmpuls iletim şeklinin değişmesi
+                </button>
+
+                <button id="Q5_choice2" class="choice">
+                    Uyartı şiddeti arttıkça oluşan impuls sayısının artması
+                </button>
+
+                <button id="Q5_choice3" class="choice">
+                    İmpuls için gerekli enerjinin uyartıdan sağlanması
+                </button>
+
+                <button id="Q5_choice4" class="choice">
+                    Uyartı şiddeti arttıkça impuls hızının artması
+                </button>
+            </div>
+            <button id="Q5_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 6 ---------------------------------------------------------------------------------->
+            <div id="Q6_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 6</span>
+            </div>
+            <div id="Q6_grid-content-question">
+                <div id="Q6_question">
+                    <p>Sinir hücrelerinde impuls oluşumu ve iletimi ile ilgili olarak aşağıdakilerden hangisi söylenemez?</p>
+                </div>
+
+                <button id="Q6_choice1" class="choice">
+                    Eşik değer altındaki uyarılar sinir hücresinde impuls oluşturmaz.	
+                </button>
+
+                <button id="Q6_choice2" class="choice">
+                  Miyelinsiz nöronda impuls iletimi daha hızlıdır.
+                </button>
+
+                <button id="Q6_choice3" class="choice">
+                     Sinir hücrelerinde impuls iletimi sırasında ATP harcanır.
+                </button>
+
+                <button id="Q6_choice4" class="choice">
+                    Sinir hücrelerinde iletim dendritten aksona doğru olur.
+                </button>
+            </div>
+            <button id="Q6_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 7 ---------------------------------------------------------------------------------->
+            <div id="Q7_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 7</span>
+            </div>
+            <div id="Q7_grid-content-question">
+                <div id="Q7_question">
+                    <p> Bir refleks yayında impulsun izlediği yol hangi seçenekte doğru verilmiştir?</p>
+                </div>
+
+                <button id="Q7_choice1" class="choice">
+                   Motor Nöronu — Duyu Nöronu — Ara Nöron
+                </button>
+
+                <button id="Q7_choice2" class="choice">
+                    Duyu Nöronu — Ara Nöron — Motor Nöron
+                </button>
+
+                <button id="Q7_choice3" class="choice">
+                    Ara Nöron - Duyu Nöronu — Motor Nöron
+                </button>
+
+                <button id="Q7_choice4" class="choice">
+                    Duyu Nöronu - Motor Nöron — Ara Nöron
+                </button>
+            </div>
+            <button id="Q7_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 8 ---------------------------------------------------------------------------------->
+            <div id="Q8_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 8</span>
+            </div>
+            <div id="Q8_grid-content-question">
+                <div id="Q8_question">
+                    <p>Sinir dokuyu oluşturan hücreler embriyonik dönemde hızla bölünerek çoğalır. Sinir hücreleri gelişimlerini tamamladığında ise bölünme yeteneklerini kaybeder.<span>Bu durum aşağıdaki organellerden hangisinin eksikliği
+
+sonucu oluşur?</span></p>
+                </div>
+
+                <button id="Q8_choice1" class="choice">
+                    Endoplazmik retikulum
+                </button>
+
+                <button id="Q8_choice2" class="choice">
+                    Sentrozom
+                </button>
+
+                <button id="Q8_choice3" class="choice">
+                     Golgi aygıtı
+                </button>
+
+                <button id="Q8_choice4" class="choice">
+                    Ribozom
+                </button>
+            </div>
+            <button id="Q8_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 9 ---------------------------------------------------------------------------------->
+            <div id="Q9_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 9</span>
+            </div>
+            <div id="Q9_grid-content-question">
+                <div id="Q9_question">
+                    <p>Aşağıdakilerden hangisi tüm nöronlarda gözlenen durumlardan değildir?</p>
+                </div>
+
+                <button id="Q9_choice1" class="choice">
+                    Mitokondrilerde enerji üretimi
+                </button>
+
+                <button id="Q9_choice2" class="choice">
+                    Ranvier boğumlarında impuls iletimi
+                </button>
+
+                <button id="Q9_choice3" class="choice">
+                    Sinaptik keseciklerde salgının bırakılması
+                </button>
+
+                <button id="Q9_choice4" class="choice">
+                     Oksijen tüketimi ve karbondioksit üretimi
+                </button>
+            </div>
+            <button id="Q9_next-button">
+                <a href="" class="button">Sonraki</a>
+            </button>
+
+
+            <!-- Question 10 ---------------------------------------------------------------------------------->
+            <div id="Q10_title">
+                <span style="font-weight: bold; color: #ffffff;">Soru 10</span>
+            </div>
+            <div id="Q10_grid-content-question">
+                <div id="Q10_question">
+                    <p>Duyu organlarından gelen impulsların görme, işitme, koku, ağrı, basınç ve koku şeklinde algılanmasının nedeni aşağıdakilerden hangisidir?</p>
+                </div>
+
+                <button id="Q10_choice1" class="choice">
+                    İmpuls hızlarının farklı olması
+                </button>
+
+                <button id="Q10_choice2" class="choice">
+                    Değerlendirme merkezlerinin farklı olması
+                </button>
+
+                <button id="Q10_choice3" class="choice">
+                    İmpulsların geçtiği nöron sayısının farklı olması
+                </button>
+
+                <button id="Q10_choice4" class="choice">
+                   İmpuls yönünün farklı olması
+                </button>
+            </div>
+            
+            
+            <!-- Final ---------------------------------------------------------------------------------->
+            <div id="announce">
+                <h1 id="congrats">Tebrikler!</h1>
+                <h1 id="win">TAMAMLANDI! 🏆</h1>
+                <h4 id="text"></h4> 
+                <button id="Home_button">
+                    <a href="index.html" class="button">Geri Dön</a>
+                </button>              
+            </div>            
+        </div>
+    </div>
+</body>
+
+</html>
